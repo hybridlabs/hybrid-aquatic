@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.7.6] 2026-12-30
+- Fixed dugongs and manatees not digging up clams
+- Fixed creatures turning into beyblades
+
 ## [1.7.5] 2026-12-05
 - Fixed some creatures not being caught with creature nets
 - Changed jungle lilypads to break on contact with anything in the "boats" tag
