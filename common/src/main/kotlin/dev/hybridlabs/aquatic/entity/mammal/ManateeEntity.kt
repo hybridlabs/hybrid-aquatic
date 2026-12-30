@@ -1,6 +1,7 @@
 package dev.hybridlabs.aquatic.entity.mammal
 
 import dev.hybridlabs.aquatic.entity.HAEntityTypes
+import dev.hybridlabs.aquatic.item.HAItems
 import dev.hybridlabs.aquatic.sound.HASoundEvents
 import dev.hybridlabs.hapi.entity.ai.goal.aquatic.WaterAnimalBreedGoal
 import dev.hybridlabs.hapi.entity.base.aquatic.BaseSirenianEntity
@@ -17,6 +18,8 @@ import net.minecraft.world.damagesource.DamageSource
 import net.minecraft.world.entity.*
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier
 import net.minecraft.world.entity.ai.attributes.Attributes
+import net.minecraft.world.item.ItemStack
+import net.minecraft.world.item.Items
 import net.minecraft.world.level.Level
 import net.minecraft.world.level.ServerLevelAccessor
 import java.util.function.IntFunction
@@ -25,6 +28,9 @@ import kotlin.random.Random
 @Suppress("DEPRECATION")
 class ManateeEntity(type: EntityType<out ManateeEntity>, world: Level) : BaseSirenianEntity(type, world),
     VariantHolder<ManateeEntity.Companion.Type> {
+
+    override val diggingLoot: ItemStack
+        get() = ItemStack(HAItems.CLAM.get())
 
     override fun registerGoals() {
         super.registerGoals()
